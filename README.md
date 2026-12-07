@@ -188,6 +188,7 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 | [0137-single-number-ii](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0152-maximum-product-subarray) |
 | [0179-largest-number](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0179-largest-number) |
+| [0189-rotate-array](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0229-majority-element-ii) |
@@ -609,6 +610,7 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 | [0002-add-two-numbers](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0002-add-two-numbers) |
 | [0062-unique-paths](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0258-add-digits) |
 | [0264-ugly-number-ii](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0279-perfect-squares) |
@@ -754,6 +756,7 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0088-merge-sorted-array) |
 | [0142-linked-list-cycle-ii](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0142-linked-list-cycle-ii) |
+| [0189-rotate-array](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0287-find-the-duplicate-number) |
 | [0475-heaters](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0475-heaters) |
 | [0853-most-profit-assigning-work](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0853-most-profit-assigning-work) |
