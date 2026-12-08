@@ -21,6 +21,7 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 | [0525-contiguous-array](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0525-contiguous-array) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0535-encode-and-decode-tinyurl) |
 | [0560-subarray-sum-equals-k](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0567-permutation-in-string) |
 | [0721-accounts-merge](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0721-accounts-merge) |
 | [0893-all-nodes-distance-k-in-binary-tree](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0893-all-nodes-distance-k-in-binary-tree) |
 | [0896-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0896-smallest-subtree-with-all-the-deepest-nodes) |
@@ -68,6 +69,7 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 | [0316-remove-duplicate-letters](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0316-remove-duplicate-letters) |
 | [0516-longest-palindromic-subsequence](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0516-longest-palindromic-subsequence) |
 | [0535-encode-and-decode-tinyurl](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0535-encode-and-decode-tinyurl) |
+| [0567-permutation-in-string](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0567-permutation-in-string) |
 | [0583-delete-operation-for-two-strings](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0583-delete-operation-for-two-strings) |
 | [0606-construct-string-from-binary-tree](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0606-construct-string-from-binary-tree) |
 | [0721-accounts-merge](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0721-accounts-merge) |
@@ -759,6 +761,7 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 | [0189-rotate-array](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0287-find-the-duplicate-number) |
 | [0475-heaters](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0475-heaters) |
+| [0567-permutation-in-string](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0567-permutation-in-string) |
 | [0853-most-profit-assigning-work](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0853-most-profit-assigning-work) |
 | [0876-middle-of-the-linked-list](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0876-middle-of-the-linked-list) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Saumya1915/LeetCode-Solution/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
@@ -821,6 +824,7 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 ## Sliding Window
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0567-permutation-in-string) |
 | [1586-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Saumya1915/LeetCode-Solution/tree/master/1586-longest-subarray-of-1s-after-deleting-one-element) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Saumya1915/LeetCode-Solution/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2653-sliding-subarray-beauty](https://github.com/Saumya1915/LeetCode-Solution/tree/master/2653-sliding-subarray-beauty) |
