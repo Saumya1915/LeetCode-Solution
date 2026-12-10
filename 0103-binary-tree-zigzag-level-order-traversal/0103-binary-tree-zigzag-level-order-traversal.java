@@ -41,8 +41,8 @@ class Solution {
             }
             list.add(ans);
             flag=!flag;
-        }
-        return list;
+                }
+                        return list;
         
 
     }
