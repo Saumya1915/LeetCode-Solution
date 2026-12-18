@@ -622,6 +622,7 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 | [0062-unique-paths](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0258-add-digits) |
 | [0264-ugly-number-ii](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0279-perfect-squares) |
@@ -689,6 +690,7 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 | ------- |
 | [0137-single-number-ii](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0137-single-number-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0222-count-complete-tree-nodes) |
+| [0231-power-of-two](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0287-find-the-duplicate-number) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Saumya1915/LeetCode-Solution/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1435-xor-queries-of-a-subarray](https://github.com/Saumya1915/LeetCode-Solution/tree/master/1435-xor-queries-of-a-subarray) |
@@ -811,6 +813,7 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 | [0025-reverse-nodes-in-k-group](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0025-reverse-nodes-in-k-group) |
 | [0203-remove-linked-list-elements](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0509-fibonacci-number) |
 | [1667-find-kth-bit-in-nth-binary-string](https://github.com/Saumya1915/LeetCode-Solution/tree/master/1667-find-kth-bit-in-nth-binary-string) |
 | [2573-remove-nodes-from-linked-list](https://github.com/Saumya1915/LeetCode-Solution/tree/master/2573-remove-nodes-from-linked-list) |
