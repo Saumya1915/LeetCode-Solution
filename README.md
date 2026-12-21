@@ -187,6 +187,7 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 | [0063-unique-paths-ii](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0073-set-matrix-zeroes) |
+| [0078-subsets](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0088-merge-sorted-array) |
@@ -448,6 +449,7 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 | [0046-permutations](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0052-n-queens-ii) |
+| [0078-subsets](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0078-subsets) |
 | [0131-palindrome-partitioning](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0131-palindrome-partitioning) |
 | [0494-target-sum](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0494-target-sum) |
 | [1160-letter-tile-possibilities](https://github.com/Saumya1915/LeetCode-Solution/tree/master/1160-letter-tile-possibilities) |
@@ -689,6 +691,7 @@ This repository contains my solutions to various LeetCode problems. Each solutio
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0137-single-number-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/Saumya1915/LeetCode-Solution/tree/master/0231-power-of-two) |
