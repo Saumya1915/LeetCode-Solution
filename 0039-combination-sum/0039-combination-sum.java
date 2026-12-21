@@ -1,31 +1,26 @@
 class Solution {
-    public void solve(int index,List<Integer>ans,List<List<Integer>>list,
-    int[] candidates,int target,int sum){
-
-        if(sum>target || index>=candidates.length){
+    public void solve( List<List<Integer>>ans, List<Integer>list, int target, int[] candidates,int index ){
+        if(target<0){
+            return;
+        }
+        if(target==0){
+            ans.add(new ArrayList<>(list));
+            return;
+        }
+        if(index>=candidates.length){
             return;
         }
 
-        if(sum==target){
-            list.add(new ArrayList<>(ans));
-            return;
-        }
-
-        //take
-        ans.add(candidates[index]);
-        solve(index,ans,list,candidates,target,sum+candidates[index]);
-        ans.remove(ans.size()-1);
-
-        //not take
-        solve(index+1,ans,list,candidates,target,sum);
-
+        list.add(candidates[index]);
+        solve(ans,list,target-candidates[index],candidates,index);
+        list.remove(list.size()-1);
+        solve(ans,list,target,candidates,index+1);
     }
     public List<List<Integer>> combinationSum(int[] candidates, int target) {
+        List<List<Integer>>ans=new ArrayList<>();
+        List<Integer>list=new ArrayList<>();
+        solve(ans,list,target,candidates,0);
+        return ans;
         
-        List<List<Integer>>list=new ArrayList<>();
-        List<Integer>ans=new ArrayList<>();
-        solve(0,ans,list,candidates,target,0);
-        return list;
-         
     }
 }
